@@ -1,0 +1,17 @@
+{
+  "name": "decimal-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "decimal.js-light": "^2.5.1",
+    "big.js": "^7.0.1"
+  }
+}
